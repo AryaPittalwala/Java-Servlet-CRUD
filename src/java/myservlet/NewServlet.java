@@ -31,7 +31,7 @@ public class NewServlet extends HttpServlet {
     
     private Connection getConnection() throws Exception {
         Class.forName("com.mysql.cj.jdbc.Driver");
-        return DriverManager.getConnection("jdbc:mysql://localhost:3306/CRUD?useSSL=false&allowPublicKeyRetrieval=true", "root", "Arya2005");
+        return DriverManager.getConnection("jdbc:mysql://localhost:3306/CRUD?useSSL=false", "root", "Arya2005");
     }
 
     protected void processRequest(HttpServletRequest request, HttpServletResponse response)
